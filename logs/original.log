@@ -1,0 +1,243 @@
+Waiting for HeightUniform
+Waiting for statement imports
+Checking Geometry 4f2c71bd91212f5300e23d38183f696509bad474d8082ddd4d89c79d4f2e81b9
+'JSP1038.Direct.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.arch_type' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.models' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.local_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.complex_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.probes_of_modes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.real_actions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.complex_actions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.smooth_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.real_ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.ComplexVector.model_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.ComplexVector.global_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.bottom_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.bottom_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.covariance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.cohomology' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.FormCoordinates.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.FormCoordinates.embeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.directions_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.directions_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.RealVector.equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.ComplexVector.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.ComplexVector.coclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.ComplexVector.conjugate_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.ComplexVector.unitary_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.ComplexVector.equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.separates_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.vectors_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.real_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.complex_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.dr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.dc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.equationsR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.equationsC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.scalar_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.scalar_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.scalar_jetR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.scalar_jetC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.on_tuple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.smooth_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.pull_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.exterior_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.smooth_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.form_pull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.separates_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.smooth_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.rt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.right_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.left_rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.alt_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.alt_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.insert_aut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.real_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.complex_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.real_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.complex_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.real_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.complex_invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.project_insert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.symmetric_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.trace_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.diff_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.frame_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.project_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.trace_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.frame_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.frame_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.test_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.test_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.frame_tag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.frame_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.reconstruct_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.frame_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.density_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.density_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.pair_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.pair_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.horizontal_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.location_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.cov_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.cov_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.cov_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.unique_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.move_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.tangent_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.tangent_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.antisym_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.frame_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.scalar_motion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.cov_dilated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.cov_pieces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.at_infinity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.sample_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.sample_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.sample_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.frameTerm_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.standard_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.split_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.split_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.split_recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.split_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.sample_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.triangularOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.evaluate_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.read_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.origin_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.level_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.density_rotation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.kronecker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.inner_part' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.motion_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.basic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.basicSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.basicAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.realized_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.Pullback.at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.Pullback.embeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.basic_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.basic_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.Reading.chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.Reading.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.reading' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.basicOrigin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.slice_embeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.detect_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.equations_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.density_at_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.mass_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.mass_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.mass_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.pairAt_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.pairAt_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.field_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.field_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.field_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.field_deriv_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.product_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.product_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.product_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.values_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.field_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.term_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.term_deriv_stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.term_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.term_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.step_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.step_special' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.step_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.null_current' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.null_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.translates_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.triangular_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.density_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.massAt_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.zero_of_approximated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.no_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.triangle_embeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.via_triangles_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.via_closed_forms_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.via_betti_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.via_approximation_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.shrink_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.shrink_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.approx_of_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.regular_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.reads_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.Directions.strip_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.via_cusp_bounds_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.cusp_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.realized_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Geometry
+Verified Geometry b5e0e63790a80053e88b0d648685698fedbdf4c9f88e2057046e6de11fd7cd0f
+Waiting for forward arithmetic
+Checking Solution 9596dea82784394d082c12b8665bbd8c869928d9721fc2b0c118f20827e93a93
+'JSP1038.away_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.thorne_of_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.forward_modularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.forward_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.cohomological_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.jsp_001038' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Solution
+Verified Solution ddfc1ab17f9cf161824e7f5b489dfb79889b23229a06f41ed0cdbc9a43b7bf4e
+Checking CheckJSP 570ebac05eae7e3f7e3620525332f95c85b0fd99100fd510a49137015a160134
+@jsp_001038 : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] (E : Curve K), integralEnd E → Thorne26 E
+@check_JSP001038 : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] (X : Over (Spec ↧K)) [inst_2 : GrpObj X]
+  [IsProper X.hom] [GeometricallyIntegral X.hom],
+  topologicalKrullDim ↥X.left = 1 →
+    (∀ (φ : X ⟶ X), IsMonHom φ → ∃ m, φ = 𝟙 X ^ m) →
+      LocalCorrespondence.LLC ∧
+        ∃ σ F,
+          (∀ (v : FiniteTensor.Place K), F.localRep v = (σ v).π) ∧
+            F.action.IsIrreducible ∧
+              (∀ (x : ↥(Flath.restricted F.ref)), ∀ᶠ (g : Gf K) in 𝓝 1, (F.action g) x = x) ∧
+                (∃ i,
+                    Function.Injective ⇑i ∧
+                      ∀ (g : Gf K) (x : ⨁ (i : Fin (2 ^ nrRealPlaces K)), ↥(Flath.restricted F.ref)),
+                        i (((Copies F.action) g) x) = ((targetAction K (nrRealPlaces K + nrComplexPlaces K)) g) (i x)) ∧
+                  (∃ i,
+                      Function.Injective ⇑i ∧
+                        ∀ (g : Gf K) (x : ↥(Flath.restricted F.ref)), i ((F.action g) x) = ((totalAction K) g) (i x)) ∧
+                    ∀ (ℓ : ℕ) [inst_5 : Fact (Nat.Prime ℓ)],
+                      ∃ ρ,
+                        IsCohomology X.hom 1 ρ ∧
+                          MainClauses.ArithmeticGeometry.IsIrreducible ρ ∧
+                            ∀ (v : FiniteTensor.Place K),
+                              ↑ℓ ∉ v.asIdeal →
+                                (∃ R, Place.IsRestriction ρ v R ∧ ∃ V, Place.IsGrothendieck R V) ∧
+                                  ∀ (R : Gal((lf v).Kb/(lf v).K) →* GL (Fin 2) (PadicAlgCl ℓ)),
+                                    Place.IsRestriction ρ v R →
+                                      ∀ (V : Place.WeilDeligne (lf v) (PadicAlgCl ℓ) 2),
+                                        Place.IsGrothendieck R V →
+                                          ∀ (a : LocalCorrespondence.ArtinMapFamily)
+                                            (ε : LocalCorrespondence.EpsilonFactorFunction)
+                                            (rec : LocalCorrespondence.Rec),
+                                            IsLocalLanglandsData a ε rec →
+                                              ∀ (j : PadicAlgCl ℓ ≃+* ℂ),
+                                                ∃ B,
+                                                  (rec (lf v) 2 (σ v)).N * ↑B = ↑B * V.N.map ⇑j.toRingHom ∧
+                                                    ∀ (w : ↥(lf v).W),
+                                                      (rec (lf v) 2 (σ v)).ρ w * ↑B =
+                                                        ↑B * LF.nrm (1 / 2) w • (V.ρ w).map ⇑j.toRingHom
+'JSP1038.jsp_001038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'check_JSP001038' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CheckJSP
+Verified CheckJSP 9b95128be46866309a15e0caf0eb58b5519fc31b7b450d70060dbe13bb23d5e1

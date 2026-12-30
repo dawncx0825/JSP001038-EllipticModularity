@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+lean/.lake/
+lean/build/
+lean/gln/
+paper/upstream/gln.git/
+paper/upstream/gln-9924a353.zip

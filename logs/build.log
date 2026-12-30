@@ -1,0 +1,356 @@
+Sources verified 302 gln roots 32
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Verified JSP1038.Exterior cd5d600c736cdcff2eb3b25daaea07f887b4b2bfffc7447f7a48e127b9dd24e6 0
+Verified JSP1038.Compact d185c469c6fa1c4869d5694c7d734e8fcf356223b43e66ca1099472b3b725990 0
+Verified JSP1038.Ends fef5317d39212f3c4158d51fab3ce0f1579c2927662aac50fd577d95b3ebea49 0
+Verified JSP1038.Tower 276b54219b028cdc30d33e61b259c850f3177ffb1a087030ac4e4e33c801de3d 0
+Verified AdjointSum 233cfb1ca296efcf3120f75c3ba1238a12278e6df36e8d10acbebabb2c8edf76 2
+Verified CyclicTests 5722463056f27be1cad7b3a35bf9442aebaa854ee4497a5f59ba70d28b01a724 2
+Verified FiniteAlternating 9ed8d84e89dd2191aa523a6455df3615051e0f91e7390cf985e27e3bf644d326 2
+Verified FlatForms d61e7ada4c544f49d147f05a1de658ce473cd52a45f74798c66c2b89e09ee9f7 1
+Verified DirectLLC cff51a9dc944431dfdfc88c27f0834db2f964827dd477ae2f65cd7079b27be60 1
+Verified JSP1038.Local 6a192dc4313163526e1454bcd6ff43976ddf76598df2a51f026dd856585134bb 0
+Verified JSP1038.Resolution 9023f76adaa455aa40be39e3521f6a3574143ac440b9bdee11c319b76bc365f6 0
+Verified JSP1038.Flath 4a2f53f128398378b065ec603fbc6762271a1e5f58b83f966af0605213f3d2af 0
+Verified CuspOffset e821ccd9e5a24203c9e6ba89cefb907fad8ff60afffa10fc9f8e80d748135781 1
+Verified JSP1038.Density 54fc58158d8f0a3224032627711dbf959c03cdb35e7e16463a1afe0c56bc3413 0
+Verified OrbitWindow a73d071b231b140847f12d5c7ef460fa19071c10e3e589ef4550ccc3b0e89e55 2
+Verified DecayNumerical f91637e00ff88f347a3b014ae59d484c4d4f507d1160b51a34353b4972cae6b1 2
+Verified DecayGrowth 0cec698c30e663a27925f13d2df9ec8e2fec2faf2d9a6152106f556c740dbd24 3
+Verified JSP1038.Cartan 5e062e7f3c266386d3a2e05ffb42b8eeecbf8aa9b9e5883abccc9aca93f3afac 0
+Verified DecayTransfer 148b12f4a4010db68ab3974e77df0a72b866dfadec579145e4085799bee7c2d9 2
+Verified JSP1038.Stokes bce0066e9fc0cf93cddc23052a018fe07696c60137553f355883ed94f42c1e06 0
+Verified JSP1038.Relations d11f26508e370481e50714abb0a83a4963ea1f748326bbc6cd551eac0c19c619 0
+Verified JSP1038.Transport 43c8cd3cc3980d87ddb245f8cdc1222f0f265e3019d01c22838f6d5a2fed4bfb 0
+Verified DescentBoundary fd88555dcea497a49732add0171bb68b03b10e724fd6c7631e997ac10c919a5f 2
+Verified JSP1038.Contraction 80a8a74ec67f3f6bf41e191d981c05c11286ed47c18602b90f0aa1a301007fd5 0
+Verified AdjointDivergence 76db64f8ce511a7ec7b589ad8554e18dfb540e1e983bafe9023342a333d11225 1
+Verified ExteriorFrame e21111a3a1a4187412a95a013eca413fd74ac7522b5267b1adfb22e3d09cd662 1
+Verified FlatPull 3c1fb5921733ab0a489082159b2832f0f300f6808d54c7ad8d4cd975904a205b 1
+Verified FlatExact 407b738c8984a3ca2ad31842bec74303852c0f40ee86ed9c217e98526fae392e 2
+Verified FlatConstants 5e409220caa368cd2219307b5cddda4ea6c91496a000ec8a79798b68f48092fe 2
+Verified LocalParameter 2ababbee824999ae89f24e1f5a7248c694d3caa4a4c39abe895e4a9116532366 0
+Verified JSP1038.FlathAssembly 04504117a5cc66d16b3c3716d6b2bb403306e9017a59cd0ff5992c46e297e571 0
+Verified JSP1038.Tate 155a1d19af6d34fbfe3f2ffe7fc302c2780706d47b3521f9172a1c4dd4d473dd 0
+Verified JSP1038.Hodge 925e3bdebc6b8374b7b70b8b2fb81659880aabea7c740a401b310eb1e4bc48e8 0
+Verified JSP1038.Levels b0b95d2e11972e3338b9fc16d3a5028781f11ae15b12bcd057f6f26f7cf87999 0
+Verified OrbitChoice cbf91c137cef7c6830ec1c944ed910cc386bc28609d2abcf820769265ff5235a 1
+Verified OrbitNormalize 96ef934bbf2a04ed7b166bf5188d4aa9bfcb22b385f75575d432c457a87cb49b 2
+Verified DecayAlternating cfd70c174f28aa9ebad90483828c41c2aa696c7feb8fd1eb20d96420b9d01018 1
+Verified DescentAverage 93874a62b91170bdceab6ccbeacfa8cacedf2092f2baef75c918b32284dcf435 3
+Verified DecayRapid c01f0cfbfdaf956eaf1d4f928007c758fa4bd1e9cbc8b79d4d4f8e06d36bd292 2
+Verified AdjointChart 29097d7831619bc814bcc4dab3a7135ef7acb395b2f19c12a7e91f72200e72ae 1
+Verified Split 4c6e86228a9d59f0ff2c38dbe0de65c65c1bf41898b0f922b03ad80991bf93b3 4
+Verified ExteriorTest d4aedc9e6451d4e62af37570794b1a278bc0cb30013874bfcf78536702c2db8c 1
+Verified FlatComposition 4c44b5d46f3362c0f8801b07411c4faf674fc95c5562eb19fe5a9de9e4c9c280 3
+Verified JSP1038.Singular b095ca19e15e2d8cd954a82383df5c11e3678f8beb8ce613fab2362c5332557d 0
+Verified DirectCore dff0dd61a4a5499e3e37633974407c2f121b4d4b7c916688e174fa865c0e02df 2
+Verified OrbitHeight 44c07d2739b7a4e294b1e25d4fb1a361ed07dffaecb6585ede87753bad06ab36 1
+Verified OrbitSmooth 0c5fc55e0d6992b987f9f2af46c9d780695dfd5c481bc9f513ddb33f8919bc8b 1
+Verified DescentWindows e26a2cfb6ce61c41141542635563d0447b776d3ecd32b3ffd9c56fc4bb64bae6 2
+Verified DescentPrimitives ab831d9d626596ffbd7cdbefd33db40f4550a68ede4751f0b9379f99fef4184e 2
+Verified CuspInterchange d48dc2d06ce39fb42fd3a3e49f2b7cebcbf8cbf40ad1e88cfce0d7803657689e 1
+Verified JSP1038.Colimit 56e336cb03d7a5353a3172483a83804da383072d7a391141c03eeeeecf4d303d 0
+Verified HeightDetection df649f32441fe3f7d0f3cc2186b67eb06273bcd98e0d23a6e4dbdaa084d2c863 1
+Verified JSP1038.Gluing dcc24e110f70fa33b0e91bdc2d901210a3e45fece1827e4c32f2f12cdeb0d45b 0
+Verified DescentCorrection 789b36d6e04e728d6ebdc42575e7c695470ae185ca8f02826ceae11b114f1a7a 1
+Verified DirectTate a5bdbb6e62562bff3b85b764ebadccff3a9315ca178fa5049281b2c7424ff372 1
+Verified DescentInduction ec3fe87d1d5764ee7c48bf500634a48e7fc187796673d12e2dfde572b3007546 1
+Verified JSP1038.BaseChange c2508394a3c37662e20ad8aca233cec789c1e026fdb9bd7e25987cde961e2789 0
+Verified DescentDetection 969402666bdc55ef271709c0aafd5141393805fa2e860204cb0efe4d4d68b3b4 2
+Verified JSP1038.Realization 8de4af0c2b0d0559b63be9b8b42cffcb0704dc9ba27b2fa352d1d84309b3ee7b 0
+Verified JSP1038.Cycles 5efb14f1ba6e419ceeaa521ffdebc698d8931c78cc343733250400df0587767d 0
+Verified JSP1038.Comparison bb02adf9c4a466b4f2d8bad04355e51efe030921dfb7bbfe2f586ef2f5f4915d 0
+Verified JSP1038.Coefficients 689646de8b92754c527cd657402ffb715d05c9d156d36f1eadda3408c75454f6 0
+Verified JSP1038.Assembly d73b37aa1c1613f4a3d595e7862d7cdd83395b637938a1f2697af8952881826d 0
+Verified JSP1038.Periods 6e835789e8b2507da90a10020928d97445f419ca247a78512a7c1244362ad842 0
+Verified JSP1038.Lifting 2265b886959e7d94031b3b846badfaefbb857eaad38f62b7d79deb79d0b36d53 0
+Verified JSP1038.Cuspidal 14efe1c908eeb211a0252954b9607d53b0e9ce7d524435fe72cb90b64af0e55f 0
+Verified JSP1038.FreeCover e2b261c0445bee8b7fc902fc5bff1845e1e622740626f4335b6127f86dff4914 0
+Verified JSP1038.SimplexCone 010d95ee4fc0f2addeaac0c33702bd618ea9201e7bd98fe74b34f280bdc62316 0
+Verified JSP1038.Bottom a7dfd42b757e034226a5157ea00c8134dbf01bba5aa2a5f0925a439a676f4657 0
+Verified JSP1038.ComplexCover 3d88fd59075ebb70b56c46ff8bb4566e25589ec03abd1e8e99ca31aac537b365 0
+Verified JSP1038.Betti a2b75eae1966d540d524c95ee26b50d6ae0b8c1286d6026fb501409e9db78bc6 0
+Verified DescentHomology b36c623cc9268983564db71e7d693ef2c8d64d70e411cac6b836c3efd3ffebbb 3
+Verified JSP1038.BettiNatural 9c1f37a7fe34e0493f08f716d0f0180b106381f3e12e151c233d8ec44da4ef0c 0
+Verified DescentCohomology 1d49260cc782c354cd81099cff8c5af8bd39a38a3d5a69c5696163e8473c0218 1
+Verified JSP1038.DeRham 157b70657cebe0386e2ff5e5751765a8b433d9a4b3d31735a98e2295aa1699d2 0
+Verified JSP1038.Paper 94c4ba03fbff0ac791114ad16dd068279fc548af175a6a53387fc78f17953b14 0
+Verified JSP1038.AdelicCover 6bc9ac4ed59c019a901b91916c8327da047db551deaba029b320e8296ef14f80 0
+Verified JSP1038.Tangent 8e2ddb408d2f5dbafeaae6869597600aede694525bf962f18758e9b14ab0f33e 0
+Verified JSP1038.RightTopology bf29fc69a03a2d837ad38acce5b0a843ab11fea85e0eb87de71ac564f340b394 0
+Verified Probe 1ea07ef3dad1b65b18e15bae71b2db8a1a5a2c131f82efe584d6bcd543035c39 3
+Verified JSP1038.Gram 5d1e5bc4462687b16a3d9ed5db08ce24d7cf396058ccbe96ccefda834b1ceb8f 0
+Verified JSP1038.SmallLevel 561f6872d83d4478dddbf7918374deb2662146d8a9a666189eb151eb6ca4dbe8 0
+Verified RealLadder 503d56267d66b91bb5ac484c3e52f856f8d43be4b7a13fa84061686020c5e146 2
+Verified SiegelShear 106643b832e24d7f29999ddd603ec8e1034e759b68c97903dabd71fe55f731d2 3
+Verified JSP1038.ArchLift 5e92237f99bb1f61c2572415c3b8008ce3998ece08abc59dedb40928f6830186 0
+Verified ArchTorus 4af920b1488c50f3db29568e2e9452164e7b50979be3078ba275170b5c1d2788 1
+Verified JSP1038.Discrete 6026b2e751b63cc80093bf6d0f261e48904cd9abeaa388aca70020f589eb2eee 0
+Verified JSP1038.ArchPath 7d11610ed73efe50ac0e7030f4af6939af21901a1bdc79e9673ac2444194abb5 0
+Verified JSP1038.Proper c48fbbacad3daa67ea309b7bb8bcf19009c81a16508b381af515889e7299db94 0
+Verified RealRead 92de90387aa2b5ff477dea5196627e7d01fad280ba011adc33de7330c9abee73 1
+Verified SiegelDiscrete 4eb94004235507b8bc61137305722c45b5eed5d077940b31aa974a2c70f1b078 2
+Verified SiegelFinite 113e4f58b75ffbff3dd8cb57e503f38a5c14efb3ad560aaa88948f2c49c98ba1 2
+Verified SiegelRows 205decd79907aec040793b1a41925c260d2a2635b3a032ed78c836e6cf464d90 2
+Verified JSP1038.AdelicCones e7deb5aa33ba585d893c4eb9c56cc7ece9346a7b34dd905176337e4a251035ac 0
+Verified TriangularSpace b55d09f2bb33cffa63b1a2e2a2f9a07b22ffdd210f418b4b4c410eab7b97f540 2
+Verified SiegelReduction ec972e4592439d0974937c6bcb6e8369f7ba68cc11ab10821041be65d4c8ab72 3
+Verified CuspUnit 4c3ec583fb48f1c0f3a00ccaa796e2e6d2f9d5957b63d8fbce98f39039f78fe9 2
+Verified SiegelScale dcb534da428419e3962743ba034fdb7f0cadb52b658be2211046b783cc86396e 2
+Verified SiegelLower a8c0a15f9a936a8040b2c3f79e69eb2246bc6fce2fb2e5f94ea9ed95382294b7 1
+Verified SiegelArch 250bb53911a2a34cb96d163859fee5e3049a95caacdb04697e18d3c4690d5f9b 2
+Verified TestVectors 98c98b1b77250104ae0aecd8e8456b9e73d1fb55c33753b07b1b13b12c24552f 3
+Verified CuspParabolic a5a0d6b4b9c915c284ae4e3cc0a4b9177a8bcc0131fd52247f8a6d631a962f16 3
+Verified JSP1038.Components da574cb6dbc0a1102e09d3ecc53271ba3ad320e98500b7b279e47e9f4508bd87 0
+Verified SiegelMoves 3e9f35b1b4db4e9c81b5256143dfd6ae5a2dd32f4aaf5d3e846a03c70633a0dc 1
+Verified SiegelDet e21f9002c1d255c0795c16448805dc0755a9329222e32dcb32dfb72aeb130492 2
+Verified TriangularLift 5d15e9f29c9ed71e8ae76ad55bd97cbbe4f234ddd36698d406829603ed108642 2
+Verified SiegelAdditive da719b0d790169759a00375fe421c1830b3324ea54dfc6febd72b1bdc03f7759 2
+Verified FiberMean 12e0d330f51d1c9f4b3dd93c473e97c439bf67bb9c118593c781805ebc25960c 3
+Verified SiegelLowerAction 58fc5d8ab754849d629e8bebe2f15deed0a14b96325287b64c0f0e38e501ad56 3
+Verified SiegelTilt 3ad082efee3e6d6d481e525492d68b5e3c14482c94c74137eba33653f33f8374 2
+Verified SiegelTorus 2723643adce19e95eccda0e909c5f2ec00b015e28e458a97c1b3d868e6cf450d 4
+Verified CuspStabilizer 9919ca4c4a3268efcefa5d9bd6ff5506c3cbc81b31e451172c647207ad866874 2
+Verified JSP1038.FiniteSections 6a69277b7aa74b2055809011340c9ac8ff999fde056e01d8b2416049c8ccd274 0
+Verified SiegelHit af2f766119c804b327860c24896abac77e885bbe493e22d9388d2ff1ab55574a 2
+Verified RealVector 9f2c8786ae1d3c4b781b0d6d21cc603c6a02497d56210f47b4e0bbbeaf17cf07 1
+Verified SiegelCompact 26ab836ed5b393551c78f0b99e4969f821c178d20e4cdf7d14a9bfb54aa39b60 2
+Verified ComplexVector 8c2fcb526b053973ab84ea556e2194bf7c239224249a399244d70125a827e460 2
+Verified TriangularSmooth 7503d3203375dc26a5b909f9db87540f3c8f7d04c0163677a6908678a857eb57 1
+Verified SiegelTransport c5df29923b6cb1b0e0c62c6c09297e3696f2ee2fac1e6553b93d63c6ecddd882 1
+Verified TriangularGram efe312d6bce65a32f44537bfb0ccc270fe7df54aa06c3bd58503bf70e1cafc53 1
+Verified TriangularOnto 32e190cf61406763536da7ce8b3af03629c9f35c4090e9494384b97f0b27a2a3 2
+Verified FiberSpecial 02e3de2fff9ce7f02bb3347844412863dcdc3232b4ee688e7f7e1857a1ebe045 2
+Verified FiberIntegral 29cb9b0ad1fc532f6370f6b9316108d8088e79af4765beebae335a4dd5c74dd1 3
+Verified SiegelStretch de491028d925ffb94466a99cb5d63ac01a866656500903b722d2e451a77514f0 2
+Verified JSP1038.SectionResolution 4810873d869d034a3677cb5f8319ce9dadab6b20dab856500605431d623f6803 0
+Verified CuspRoot 55af2e7b23c521b83b9625a7bacda707a8c205d51e2d60062b9a4654455cd961 2
+Verified CuspTransverse fb31582c954e42b5e3a7d42f15186d12e4b37157136061a43aca366e64dfc6db 2
+Verified CuspCorrection ca85326bf45399c6bf965ced3c107950d9d4e7289574e221d0285d1f5fcd8e13 2
+Verified FlatCoordinates c32f7c27aa8bb59756aa90dab77a992ffbf88e192ad9f59a4667f95f9f713863 1
+Verified SiegelOpen 7fa5bd5baebf329e9eebd00dafa65f0ac45e1f790f5df9c4226f7079b011c908 3
+Verified RealCompact cec24a123f505d8335b2fd5589773bf7c40eda55509df5e5a031b75f2cac5efb 1
+Verified ComplexPrincipal a56ddf50afd96881cf15c67008a3c076b346ee078555f7e4c1104ade068464f8 2
+Verified JSP1038.GradedSections a0caf36c8c9708d55ae6dd2a01e801995968a9c950168b9abcd6d00612df9793 0
+Verified TriangularDerivatives 089c8bc2ae29d618afdad0d5f45190b24b5ff575043959d8c90519e787074f08 3
+Verified TriangularAction 62b06264d3bb8a4974fa917f157eed8798d68337ef61c5971e89b57ef3a53621 1
+Verified FiberNull 43f6cfa854b7ba9d5aa6327b95da848e01000e2a72d7aded9b4ef062e64efb34 3
+Verified CuspBoundsLog 8f4fbf0d2eab1e1ac4b384c494bbd622bd3dfd3ce677272466d5436e4d65fa28 4
+Verified SiegelBounds e24d8f9a7025fe466ea6c00d651383fe69fe2d993f6a9d2b6de881a55b9c2c3a 1
+Verified CuspSeparation 0ea24682f58a49a095fee119639f4c96109415fa42c11068e578fc4f949fab50 1
+Verified SectionPeriods 422d0393f0323e5241038a0b1e40cdb3862c8b7e5c13a80091eb85cae6c1582c 2
+Verified CuspAltitude f1f3be7a486e4766ec0af4bb13826ea8f8b8a7dd26ee72b4c3f2169d949ffcb8 3
+Verified JSP1038.SectionPull b389a87b3f7652a211477720ee5755929745617addd62ac85cdf41eaa6439ffe 0
+Verified FlatComplex 048cd1c35d80e5b2a8c3f9af6bde71c542fd82d380b33e3cfe33a436fb0cd405 1
+Verified RealPrincipal 4d27126c37c4c1633ef502bc88f932e532eac9dd0301e72893a2837e19b34bab 1
+Verified ComplexRead 0ba08c5386ee5720d937024d7d99ea398680965437f79181a2cd9c817f4d9061 1
+Verified TriangularFibers bd8a765c233f383bcc199a16d23138126db34aadcfcd359ac4dbb046ae548fed 3
+Verified JSP1038.Partition fb64f9977354da3efaab3bf0124205f14db994bfd9138843d7830d7c008048ab 0
+Verified JSP1038.AdelicForms 3ce428cedd521b30d9cf07b80b5203872996f5e10f3bc34dcb2f3ce9ba2b4428 0
+Verified CuspPeak 93bc9ff3f87c94a83a702df32db40afffd1ed8a6aadf8a31272f6edbd8a5ad63 2
+Verified TriangularComplex 22ddfa22ac16c3a69da9da2ddb0ecdae647637fe71583d2b6f2cf69aa7b13d92 2
+Verified RealLie 239c288eeaf029b3dad406446a13661be3563d1c95e123afc5b1c94edc467532 2
+Verified ComplexDirections 17d560714a19980dc3ba6572a38ee0faa5ae49d2e0140386e269cb3d4cc4b0bd 5
+Verified SliceChart b684104862042c9fffd9eca3bc83c98639146285979f9261d3a5b248b3bd7f2f 2
+Verified JSP1038.FiniteTensor 8e35304e549a7ad08cb602821f3e66ca86a3a8b93bb3cbd99b967700c2c36299 0
+Verified JSP1038.EndBounds a309696df339596342da75deb87dee465a5f831922073578d1687720f16230fb 0
+Verified OrbitCutoff ed4f23b72474a7aea2b120075dfb0ecf5c4debb36bceb1f3be7cea5444f3029c 2
+Verified SliceAverage 462ee2175405b08163c254cb921134268b3641710b329bf412be06ad1085d475 2
+Verified JSP1038.IntegralPlace e915338613a2072db0bf3be4f257ac84bd96575b221247a454db6df563352519 0
+Verified TriangularTransport 3bc6f5f1552ef6125e270d11aadcc208ef9d532123f11edf0cf5ece9da863912 3
+Verified TriangularHeight 2037f5add26442913ea6058b253ff04de3ec9649b70f2f6727b4b00b3725283a 1
+Verified InsertFinite 685e6bd18a2c825ef9ef380206895ed3b4c7ff18ab9414293b6eb1bf67153a35 1
+Verified LocalSchur 9c969630395a8c1a00871abdf1f20c61e65a6e0b5e40fd3ec7ee55453d61842b 2
+Verified RealIntegral 3ac5241c078fc08eb020d73e27bd4f9c21ee359c9b5528ecd3dae90c900ae2f8 1
+Verified JSP1038.MetricLimit bc5c3d7dc4d88b220a0e8acb701160aacc1a599b505d840ac9f91441a4065546 0
+Verified JSP1038.CompactLevel 6ff2ea5c9af7f1aef8a64c94fd7c5138d3bce6ae251b5f3d70912029d3833f8f 0
+Verified AmbientFrame 25600a9155e7b345731d78085fa24ab671a7cd98f67d39c0404d1f201e021553 2
+Verified TriangularShape c493900d13a4e8bfde9bc43d404c96d3d0d6809321003474291f49ac5ba13c2e 3
+Verified RestrictedSimple c7a20609539ebf6820509c8a6e76772364e0f4c154957932e0cadcb5f15175bd 2
+Verified TriangularReading 2bfc00d3f80926262357dfaa00826053c28bf5214542b72960542b486dc61a72 3
+Verified CuspShift 29ab78856b741309ea1cbf03664c751e32b43a8db58014f5467c27bb43042b13 2
+Verified TriangularFamily afddf1a84a734d37b4fb17c8ca058a284b516633a3a4a8d5e8e4d547314cffbd 2
+Verified TriangularCompact 87008d5c8ea5c50c939deaebe1f29d1f679cc9f47b6f4ca2a84d56160b05f558 1
+Verified JSP1038.HalfTwist 3055da353b43f5763bbb770c7b2fd5d7a35886e7f808d602940ba080e6af267d 0
+Verified RealDiscrete 4d52b819d74b6adf372c60f0bb18c441b8e13f31ec35c15bb4378f98349b2fed 1
+Verified AmbientGram b6a327810f889e8e18c076029a0fac076a054c1f50684ad5b695732d631452bc 2
+Verified TriangularVelocity 0277dfdb54ce177dd035ef5175624c82b72429f040aca5bd495f2fab87bc39e1 2
+Verified EvaluationLaws c81d4fec6b554174e18601f1034d6bb4b69b12597e2788dc3838fab51f186a52 5
+Verified TriangularGluing 38f6870c1a005e7a6de107197aabb49bbd1a02b53eedbc94022f02ea406d6ac1 2
+Verified TriangularInverse 44c79ae489cbb599436ac880a92c5e52072a64a4bcb16fa986146a2e6c89ced6 2
+Verified JSP1038.CuspBounds 9dc51c30361f9c892ec0732da16001c6ffe966d27ec756e7be2cd346e89827dd 0
+Verified AmbientBracket 9410b35c91664a03093e98ea2db29cc474928e58a09555e14099d3a8bc8f885e 2
+Verified AmbientSmooth 8c8034ffda26fe3107d51d7f0f9aefd8a41a8be182fa724c57bb2f6a4839688b 1
+Verified SeriesGeneration a55c93db9d9217746c10c03ce864a024f5c81e874a0bc03199a54d464f6c47e9 2
+Verified AmbientTriangular 65e1417d6a7395fea1adf83f12530bbae3ffc2eb8116cc3e045d9c573f7885ae 1
+Verified TriangularDifferential 728b706acff063c3acf45e7dce72185f9cd92bee18d8cc9d0837051f4482d8a8 2
+Verified TriangularSlices 01b98272df0c3eb20668f47ce11697aa2e41bf00da874d2db6428771759aec76 1
+Verified TriangularDescent 672f4da7754dc45bd356884a4018f32fb4b537399c6df92da4ea43dabc839b6b 2
+Verified FiniteRealization a92894a6f53511b850295523117e20afef8b1c8c05fa390cb8359078fac20012 3
+Verified AmbientOrbit 33a814c5b11e9c92cc5fc3bbe748c4a0a490455926990ff9f0a8861fbac0d7bb 2
+Verified ComplexLowest 84b1cabab8dea93327a0aeddadd93919482a1526c8218d0fc2e6f096e271e3b5 2
+Verified RealLowest b2e7ec4aeba9239e4ad3fc330c984029bb70800487a3e99a067843bc0867b6f3 2
+Verified TriangularAdjoint 4428342ce59c6e0e0357399f9dd4c3a1e3f7c59597f0b5b44f3d40992018685e 1
+Verified TriangularCutoff 144273cd55a0f3110f98bf1024a76adb3a05dc86069cb7d1351f312e5804c232 3
+Verified AmbientSpanning 3ee1f9e2772e8e1bc99b17abc11d6126cb78106fe2d0961c54399a48797421bb 1
+Verified ProductMap 8ac85dda128152317fc7f034f6e6b5d9f04c9d3571ec3ce6962fb8e1fb69c12b 4
+Verified AmbientProjection d5c3028117400d8c1885296325001957329f4d43467b1025a11a380839af4931 2
+Verified OrbitAxes cf16b1598cc370d00715d5348ce4e68791e82d0b67d1545d6e6de118acf576e0 2
+Verified TriangularHorizontal 9c18547ef3babdd61effb1d25b1d9f366fe2e3e3a1097bf75e4872b536c8a258 3
+Verified RealDirections 97a274961c23dfc618b278d7a0a76eb7149821bd80cff83df0c87667cc9f11f6 3
+Verified DescentRegion e7f2ed2bd5677602f8ba1db86ddc2c33000b306959c29d4a1e5313f2db960a75 2
+Verified DescentOpen ae241c153d8739eafbd72a2aae78cf34859c69aa2d369ce1b1041d784e3f05e4 2
+Verified DescentBump 6a2b05946d578086e423b982beddb9b9a6f95a93284303a340be900e7b695438 1
+Verified TriangularPeriods 01926da77c73325f06cc50f0581b3e5340e8d09a542d3642ce973b64cc2cd2cb 3
+Verified AmbientClosed aa4dcb86580e64b751e3f373a0d003d72e951699a9080b69b1b70f6ab3adf7f3 1
+Verified GlobalIrreducible c86cd44385527abc979e78decc39ab63e98aacc3e5ae2cf48724f9daba81c18b 1
+Verified AmbientParameters 8dfb06b6f26324f725eae48610ef6a2e3947459ca2295b012e543629c757fbf4 2
+Verified Detection f5821c33ea906daec1c781da945f7baa138b2c289f10de8422df9b3a96ffb8e4 2
+Verified AmbientHorizontal a2be847fe10c4bdc8dda9c0b70ad739c75f3fa2402d28c98b31a866388c4ce3e 1
+Verified SiegelRegion 07d27e9c35574a83d58f30a56b6a8a9417e09776f50b30698227e715fdc4a506 1
+Verified DescentTower 56b00dd5053271e7fcf08dc89c4e01168ace9290bc3b13e904b7659d31492fb0 1
+Verified DescentRestriction 96ba07b680cf02fa196912b60f232b5a2ac3e0e37a1d35664c231ef686d3ef10 2
+Verified DescentSum 4567e7729fc9a5854ef3d651a45c02ce1410d98032693e1e3528a92ca67480f8 3
+Verified TriangularCycles 4d275d1f725583e7637253ba4b1f09f66342e422f300c21abf585274ac5cc8c3 3
+Verified AdjointOrbit e3cdaef941d36e3eb26818cca3137c21d5ae7fad5cefce10a8a4c6dd807503c3 1
+Verified AmbientGenerators 1b2d0fdafc52a904081622a3b50e7d41f73238932060c70dcf898e044ad5a433 1
+Verified SiegelCover d50dc46b7eab2a36ea3117882a4cf3bf733b35d6e861067c22e6a406f91ba086 2
+Verified CompactRestriction a83c02ae81d3418e15c6d402ba20eb00af4c4241f9e423ca5e2abf5acdf339a7 2
+Verified DescentScalar 01baad093c37d8ba6f81189458ca9fb8cbad81b73e9f0caa729a7b3e63d84bbf 2
+Verified DescentLocality 804bcb355e50e718a2566dcb62dc2f749e79584e5554c5f6c7410c33f9357e1a 2
+Verified TriangularClasses 784f4dd083cf32a30523c6bfdec8f909efd3897d1ef6e6cd17e125ef1c6bb271 2
+Verified AdjointDifferential 9fd7c2656dd281d3a1fd186b5bb7e74eaa7de91315655af1cdb4813479aec727 1
+Verified AdjointInvariance 21ef91215627ca8ef4926c8a9c95ea277d32b6c7c7fb45616f9c1c6341471cf5 1
+Verified CuspThreshold a8b73a34d1e7e6e0cea54208217304c4ec81577af2f69f88e8c205cd865bc16d 2
+Verified SeriesTransfer 3735c3105f122b676efa3149c72150a54bdcc6e22312be18d78d5f8d539f8ddb 3
+Verified RationalSlice 0e31e632e8b7e570dd13f94482aec646cc06bd342e15a9072c8a9c2bfac175dc 1
+Verified DescentTests 0866b60ae23068554b48701dbe7003e0ef6eec181fe674b25969fd44156bfa64 1
+Verified AdjointFamily 1f4a7011e460b4608799ca4000ef6445b483a298570f54c2bbbef508b7aa83d8 1
+Verified CuspTrim 29ad9a0d5f8c98e5ba67982f5a9d415e6a0cc1c8abb157bbef9f95cc8c84ba1d 3
+Verified DeterminantWeight a86eebb1a404c1519a390d68a1de531c1186e9ace718db660681207be9774ccf 1
+Verified DescentBetti f7b6c9816d7268db2624bc4439ab6d9d2fc2ecdb50ffe1eefcf068291f3e50a0 1
+Verified CuspClip c260ed3f58348f4691a3f2f3bd04f1f4de259cea526ed5ae891c362557474148 4
+Verified ArchChart 5fd7bd15889533fc9dfddf9d5bea3aa78ea227dc0daa58aad4b0ceef630cfe9f 3
+Verified DescentPartition 8d5f1d8e314c6ae1e588bd3edc110af35094751f3eab65cce1485cbeb0924351 2
+Verified CuspSmooth 87ad64cbfc87616345a08e673765989f6cd50e4d01e37f57f8d8214b831bfdc3 3
+Verified MixedChart 8ca7b46341d89d1eb6fc9766aaa0019bed189cbc3cd609211190ede59c80c336 1
+Verified DescentSmall 66ced275f90c1ad4c4627608a96f1dd5afb67152cc7dd1b16560346d32d1b33d 1
+Verified SmoothWeight c3af9b2c20f6f3613ebe0fe5b70fb0eb43933e2e86c675502f6484b6964749c4 1
+Verified SinglePlace 91f4b1dda2d2e1dac5054b6694e013fec09d0d00a0519178159a35a3acdde298 3
+Verified DecayRow ba2f5e552ca30f7d719d4e8848ee147d3fe22aaf52fe946ba95a4bc5647f92b1 2
+Verified DecayVolume 6a223e8a974d709f0575652e9e1cba342a243dd7cb49d574d7b6bbf08d4acf47 3
+Verified CuspChange 040b4b4bf2b205f5fca85cc42beffed005917656005d13ae9d26a95ee337626b 4
+Verified SiegelBetti 5d1ba9c436969d232356e9f76df40f83ec5772fd095653f5d8edda2696998538 2
+Verified SmoothEvaluation 2a3009213418772bbef72167562b5258c3f2eec5dfa3f0942fc2fab9e3f3ba51 3
+Verified CentralFlow b97ae415820ebb17972b25d72acd804178fa9d78e8f0f21dbdb8413ab6a3aa3c 3
+Verified CompactCoordinates 005d601ee82f3740042fa96146c1a78ca7f9e21df6896f08d830e28d6a5c2946 4
+Verified DecayMinimum fbcf01ee4f5dc7936ccb8bb3af23dff3aff082bec12300fe71e1563b7962c549 1
+Verified LocalGerm 12c40cc7cf038321fdfba26fecde7639c3cfa5abb83c5fe62407cbf05b0f8c5e 2
+Verified SlotCancellation c3546e847b5180fbb3c0a488dbfcdbc9d630abd333e00bae884357fac71ed256 1
+Verified FlowWeight 78029375c0dbe56999ecd9ac5cf86cdaaa8667d1eb6ea9cccb4751955844f0ec 1
+Verified CuspPullback 21f406707e7f3fd7516ad62715a74e3a917c3b6e146b820bf5fc149dddb026c6 3
+Verified FrameOrthogonality 78da36158c3c800644c1d53990184e65a1f4d77d914185793eaa917ff4749121 2
+Verified CrossFlow 85b60bbb23555829c07aba587edd0676406c126fefe41a4d3c4cde12b2ce0b9c 2
+Verified ScalarODE 14371d0088c651224d4ce7d7af00519f2e94037781d567f672f1e408289db062 2
+Verified SliceContinuity 302f650c39c0eca81f3a9314f7f94f8053ff9b39509b7f572675e19c3ec2ff90 1
+Verified TraceTransport 1dbaf1caf97f48868191d9f438bc1e3051032f8acaa2c84e8c57dfaa97ff7702 1
+Verified FlowCoordinates be23114d7d82c20cb82b23a98afa3b1ad47d2a477df62c1b30717701b06f16e5 2
+Verified CompactFactors c124a97bef644c4de652b3b00cc0d52b1aec6ac0a96e22e1b069161a899e9b61 2
+Verified GermAction 8e36decedf8e45fe1e584dd752763d28f512209fe0be53aa88d6a590f2f5f5bf 3
+Verified DecaySlice d75a43d468331280be6c77a0ca1543327aed4902e7e9741547f2875879ec94cb 2
+Verified SplitAlternation 16dc2d963b788e4139e6d5061dd5ebf0e78cb409fac2cafac29858d6506f7e84 1
+Verified FrameParseval 37bf4b5e792ed5cf55fbd0c1d8709f884ef5edb562b25efdc9a97b068c206f99 1
+Verified HyperbolicFlow 519f9a38674872cb53cb5a43a2758688cd2b9817af17030da2d98ec39a30a5a7 3
+Verified ScalarSeries 05d34d80aca60f4274c95af2369c812b2c97bba48dc8764f454e03cd541f6e53 2
+Verified SmoothDilation 9f4ecbfa8480e4d0e822644580c34d9b1e64608cab832d9cbf4fc09d7dc17cbc 2
+Verified FlowFactor 76fbfb63c41fb2163d0ac291854fb9bb72e71bff37f2fd4207ee7b0b0df3379b 1
+Verified ExteriorOrder 80ddc2808d53d86ca9719c775040096d1a27d94dd136e5c37eb14bf0d2b8970a 1
+Verified RealJet 85b849b668708608f46ce95b4b7a09bc51bb9386d2c4fe5cafc4306d6b27ecaa 2
+Verified ComplexJet e7667185dc4ac9148ef6fa041c9d1b7b28fc4f54035f3a052f056c25ee044733 2
+Verified ScalarContinuity 310c63763a6b9158101568246cd5bc46e6dcbdc83a0fc281274a7c2ca337b648 1
+Verified TriangularMixed 92aebc9fbfcd56aaef1fb16872c414bea2311fd4180fead370b2e141d360089c 1
+Verified DecayCenter 2ac5502dee0529602753949794aca6a621ae712a35df670ed5598af7b9e69780 4
+Verified RealClosed 252e8c38d251284315b195d4e7d2b1542de4047fe0c884deed6957d1d3ab9529 2
+Verified ComplexQuadratic f270792d19375ac0d8d433e69a2972073a2254d307a23fb569e9bf394a62575a 3
+Verified DecayRotation a78045f2e8f02018b3cc0fdcf9330699ceb13bccea5e32f973b60798a4176e9a 2
+Verified ComplexClosed 4e308407dcf71806a7749d4b9c34731c02c09b178948794dac3c0533ffec1d1b 3
+Verified DecayCover ce6c3addb838d6bcad2dac3e936a71f3405bf865a86c144557b22618b5105d0d 3
+Verified AxisPaths 49b0c362d43f8d273fdb03cccc9fe0fabbad0b78634e74779d74ee90f8e550f7 2
+Verified HeightBox 45270cd4a45e9b84a19daa6c1004a602a251b9ae3591e52547e4480132a13821 2
+Verified HeightAffine 280ae487332939150843d2201b6af2a65459632d350cc5613cd8e2731200e00d 2
+Verified DecayModerate 98e08d0cff561d525ff8bfd47d5d61971b8f3a881729c20896564700cdacb017 1
+Verified AxisWeight d7c534362622c0b14f1fc53383e0d49ea5ae53eaed4005180638a2288b12c5fd 2
+Verified HeightRotation c68e76dc3425f5bf43abb373118815c52ba8a0f8da83d2ad6ae175c4314e799c 2
+Verified HeightClipped 2b384b04b4e019c6d7edf7c2f78f823f9fe363ff026afb33ef49393d0f963a45 4
+Verified HeightScaling 442d712614ffba321db2b0ddec59d393a9d024796f327d45bfe65ccf66c2a606 4
+Verified HeightGerm de095e2da3edad1264201687fc7e39c9f487c1584db74f76a6f708ed862ab3af 3
+Verified AmbientPaths 79a18540f2cf51f16c5ee54a534c8d90b32b91fe538984b3b3c94f1cc319774b 4
+Verified DecayDerivative 7fef0075f5ad79b672ab740b304b200ab4fcbf4d63255e67dc0c0d34ac729bff 2
+Verified HeightNormalize 15c9664c7020d933f11206f2a3f613f05295891983f72fdf38f49fbb6ad48459 3
+Verified HeightLinear 74687e126301ad9b9b9b6929b90cf6c0b7c4a0ae27ace8ef68e225e8aced9527 5
+Verified HeightShifted 2eb26f39d56be5634ab876c98be9e39b9f2c9bb07620bb4ac36d57edc96dc18c 2
+Verified AmbientAxes 5ddcbd10adca3b5f7701eb1fd6434ce5cd84cfeaaa64ef4b408a99c273c29ad6 2
+Verified HeightSection 04864b663860efa3ec5fb7ad434271f85103227cc4a19c1a27547355d4385e90 3
+Verified HeightSmooth 8cfc2de1ac035c15d0477a373d1ed0ce48540d555e24c63b652812ee1731e57c 4
+Verified HeightGrowth 254628c5362f3f5aa90c8df43d66d93fb3ed24c80848e93c57466e7133773f77 2
+Verified HeightBounds efc87f3fafcde2974afd838854ad2e930c06c4a3c01ba8bc4d76451c6f0a75ad 2
+Verified HeightRay 9526be81116f6fad6624f544c077c59ac16c6baff4b8aae03d6ba18751e43a0a 4
+Verified HeightContinuity b7300338688be4177b9d5d234b9790eda8eb3251434d4118b7173bddcbf096e2 5
+Verified HeightUniform 5d7678c377a79a818f62f3f136aebbb4f9d1ef407aeae3a8034b6fb5866ca6f1 2
+Verified HeightFixed 5ba918edfca8b018e910f0b6b0e9d8db62917213e34ce18db396831bf925b376 3
+Replayed Geometry
+Verified Geometry b5e0e63790a80053e88b0d648685698fedbdf4c9f88e2057046e6de11fd7cd0f 185
+Replayed Solution
+Verified Solution ddfc1ab17f9cf161824e7f5b489dfb79889b23229a06f41ed0cdbc9a43b7bf4e 6
+Replayed CheckJSP
+Verified CheckJSP 9b95128be46866309a15e0caf0eb58b5519fc31b7b450d70060dbe13bb23d5e1 2
+'JSP1038.away_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.thorne_of_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.forward_modularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.Direct.forward_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.cohomological_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'JSP1038.jsp_001038' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Solution
+ @jsp_001038 : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] (E : Curve K), integralEnd E → Thorne26 E
+@check_JSP001038 : ∀ {K : Type} [inst : Field K] [inst_1 : NumberField K] (X : Over (Spec ↧K)) [inst_2 : GrpObj X]
+  [IsProper X.hom] [GeometricallyIntegral X.hom],
+  topologicalKrullDim ↥X.left = 1 →
+    (∀ (φ : X ⟶ X), IsMonHom φ → ∃ m, φ = 𝟙 X ^ m) →
+      LocalCorrespondence.LLC ∧
+        ∃ σ F,
+          (∀ (v : FiniteTensor.Place K), F.localRep v = (σ v).π) ∧
+            F.action.IsIrreducible ∧
+              (∀ (x : ↥(Flath.restricted F.ref)), ∀ᶠ (g : Gf K) in 𝓝 1, (F.action g) x = x) ∧
+                (∃ i,
+                    Function.Injective ⇑i ∧
+                      ∀ (g : Gf K) (x : ⨁ (i : Fin (2 ^ nrRealPlaces K)), ↥(Flath.restricted F.ref)),
+                        i (((Copies F.action) g) x) = ((targetAction K (nrRealPlaces K + nrComplexPlaces K)) g) (i x)) ∧
+                  (∃ i,
+                      Function.Injective ⇑i ∧
+                        ∀ (g : Gf K) (x : ↥(Flath.restricted F.ref)), i ((F.action g) x) = ((totalAction K) g) (i x)) ∧
+                    ∀ (ℓ : ℕ) [inst_5 : Fact (Nat.Prime ℓ)],
+                      ∃ ρ,
+                        IsCohomology X.hom 1 ρ ∧
+                          MainClauses.ArithmeticGeometry.IsIrreducible ρ ∧
+                            ∀ (v : FiniteTensor.Place K),
+                              ↑ℓ ∉ v.asIdeal →
+                                (∃ R, Place.IsRestriction ρ v R ∧ ∃ V, Place.IsGrothendieck R V) ∧
+                                  ∀ (R : Gal((lf v).Kb/(lf v).K) →* GL (Fin 2) (PadicAlgCl ℓ)),
+                                    Place.IsRestriction ρ v R →
+                                      ∀ (V : Place.WeilDeligne (lf v) (PadicAlgCl ℓ) 2),
+                                        Place.IsGrothendieck R V →
+                                          ∀ (a : LocalCorrespondence.ArtinMapFamily)
+                                            (ε : LocalCorrespondence.EpsilonFactorFunction)
+                                            (rec : LocalCorrespondence.Rec),
+                                            IsLocalLanglandsData a ε rec →
+                                              ∀ (j : PadicAlgCl ℓ ≃+* ℂ),
+                                                ∃ B,
+                                                  (rec (lf v) 2 (σ v)).N * ↑B = ↑B * V.N.map ⇑j.toRingHom ∧
+                                                    ∀ (w : ↥(lf v).W),
+                                                      (rec (lf v) 2 (σ v)).ρ w * ↑B =
+                                                        ↑B * LF.nrm (1 / 2) w • (V.ρ w).map ⇑j.toRingHom
+'JSP1038.jsp_001038' depends on axioms: [propext, Classical.choice, Quot.sound]
+'check_JSP001038' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CheckJSP
+

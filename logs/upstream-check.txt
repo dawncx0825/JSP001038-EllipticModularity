@@ -1,0 +1,9 @@
+Byte-identical files in selection: 48
+Commit 9924a353b78b2920c20fdf585ae0e302d6206451
+Tree 67b01c7c25b2ab0d38bded4db7c131a31dd541ce
+All files 129503 Lean files 129497
+Textual import index only, not an elaboration or kernel check.
+Results.Main 128001 local modules; Challenge reachable: False external roots: ['Lean', 'Mathlib']
+Results.All 129496 local modules; Challenge reachable: False external roots: ['Lean', 'Mathlib']
+Results.AllFields.WeilDeligne.LocalGlobalCompatibility 72427 local modules; Challenge reachable: False external roots: ['Lean', 'Mathlib']
+Results.Clauses.AbelianVarieties.AbstractNumberField.FromModel 72379 local modules; Challenge reachable: False external roots: ['Lean', 'Mathlib']
